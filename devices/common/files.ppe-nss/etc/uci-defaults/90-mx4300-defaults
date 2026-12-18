@@ -1,0 +1,9 @@
+#!/bin/sh
+# MX4300 identity defaults, applied once.
+[ "$(uci -q get system.@system[0].mx4300_defaults)" = 1 ] && exit 0
+uci -q set system.@system[0].hostname='MX4300'
+uci -q set system.@system[0].timezone='CST-8'
+uci -q set system.@system[0].zonename='Asia/Shanghai'
+uci -q set system.@system[0].mx4300_defaults='1'
+uci -q commit system
+exit 0
