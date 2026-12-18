@@ -1,0 +1,26 @@
+{
+ "latest": "ppe-nss-20261218T081559Z-50255072757",
+ "releases": [
+  {
+   "tag": "ppe-nss-20261218T081559Z-50255072757",
+   "time": 1797603012,
+   "groups": [
+    "ipq807x-1g"
+   ]
+  }
+ ],
+ "flavours": {
+  "ppe-nss": {
+   "latest": "ppe-nss-20261218T081559Z-50255072757",
+   "releases": [
+    {
+     "tag": "ppe-nss-20261218T081559Z-50255072757",
+     "time": 1797603012,
+     "groups": [
+      "ipq807x-1g"
+     ]
+    }
+   ]
+  }
+ }
+}
